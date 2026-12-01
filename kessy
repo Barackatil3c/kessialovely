@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday My Queen ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #fce4ec, #fff0f5, #f8dce5);
+    font-family: 'Poppins', sans-serif;
+    color: #50313d;
+    line-height: 1.9;
+    display: flex;
+    justify-content: center;
+}
+
+/* MAIN LETTER */
+.letter {
+    width: 100%;
+    max-width: 850px;
+    padding: 55px 65px;
+    background: rgba(255,255,255,0.96);
+    border: 2px solid #e8b7c6;
+    border-radius: 20px;
+    box-shadow: 0 15px 45px rgba(128,50,80,0.15);
+    position: relative;
+    overflow: hidden;
+}
+
+.letter::before {
+    content: "♥";
+    display: block;
+    text-align: center;
+    font-size: 32px;
+    color: #c56b88;
+    margin-bottom: 15px;
+}
+
+.main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    text-align: center;
+    color: #a83259;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+.opening {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    color: #b84c70;
+    margin-bottom: 15px;
+}
+
+.letter p {
+    font-size: 15px;
+    margin-bottom: 20px;
+    text-align: justify;
+    color: #60434e;
+}
+
+.closing {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    text-align: center;
+    color: #a83259;
+    margin-top: 35px;
+}
+
+.final-wish {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #bd426a;
+    margin-top: 25px;
+}
+
+.divider {
+    width: 100px;
+    height: 2px;
+    background: #d995aa;
+    margin: 25px auto;
+}
+
+.footer {
+    text-align: center;
+    font-family: 'Great Vibes', cursive;
+    font-size: 30px;
+    color: #b84c70;
+    margin-top: 20px;
+}
+
+/* VIDEO SECTION */
+.video-section {
+    margin: 40px 0;
+    padding: 25px 20px;
+    background: linear-gradient(135deg, #fff0f5, #fce4ec);
+    border: 1px solid #e8b7c6;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.video-section h2 {
+    font-family: 'Playfair Display', serif;
+    color: #a83259;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.video-section p {
+    text-align: center;
+    font-size: 14px;
+    color: #805365;
+    margin-bottom: 20px;
+}
+
+.video-section video {
+    width: 100%;
+    max-width: 650px;
+    max-height: 500px;
+    border-radius: 15px;
+    border: 3px solid white;
+    box-shadow: 0 8px 25px rgba(128,50,80,0.2);
+    background: #000;
+}
+
+.video-caption {
+    font-family: 'Great Vibes', cursive;
+    font-size: 29px;
+    color: #b84c70;
+    margin-top: 15px;
+}
+
+/* HEART DECORATIONS */
+.heart {
+    text-align: center;
+    color: #d47c99;
+    font-size: 22px;
+    margin: 15px 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    .letter {
+        padding: 35px 22px;
+    }
+
+    .main-title {
+        font-size: 20px;
+    }
+
+    .letter p {
+        font-size: 13px;
+        text-align: left;
+    }
+
+    .opening {
+        font-size: 32px;
+    }
+
+    .closing {
+        font-size: 32px;
+    }
+
+    .final-wish {
+        font-size: 21px;
+    }
+
+    .video-section h2 {
+        font-size: 19px;
+    }
+}
+
+/* PRINT */
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .letter {
+        box-shadow: none;
+        max-width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="letter">
+
+    <h2 class="main-title">
+        HAPPY BIRTHDAY TO MY LOVE,<br>
+        MY BEST FRIEND, MY EVERYTHING ❤️🎂
+    </h2>
+
+    <p class="opening">My lovely lover,</p>
+
+    <p>
+        Today is not just another day. It's the day someone very special
+        to my heart was born, someone who has become more than just my
+        girlfriend. You are my best friend, my happiness, my comfort,
+        my home, and sometimes even the mother figure I need when life
+        gets difficult.
+    </p>
+
+    <p>
+        I don't know if I will ever find the perfect words to explain
+        how much you mean to me, but I want you to know that I appreciate
+        every little thing about you. I love how you correct me when I
+        make mistakes, how you guide me when I lose my way, how you
+        understand me even when I don't know how to explain myself,
+        and how you never stop teaching me to become a better person.
+    </p>
+
+    <p>
+        Sometimes I see you not only as the woman I love but also as
+        the person who takes care of me, advises me, corrects me and
+        reminds me when I'm doing things wrong. That's something I'll
+        never take for granted. You have a beautiful way of making me
+        feel loved, protected and understood.
+    </p>
+
+    <p>
+        You are one of the biggest reasons behind my happiness.
+        Even on days when life isn't easy, just knowing that I have
+        you makes things feel a little better. Your presence brings
+        peace to my heart, your smile gives me reasons to smile,
+        and your love makes my world a much better place.
+    </p>
+
+    <p>
+        On your birthday, I wish you more than just presents, beautiful
+        moments and celebrations. I pray that God blesses you with a
+        long life, good health, endless happiness, success and
+        everything your heart has ever wished for. May life be as
+        kind to you as you have been to my heart.
+    </p>
+
+    <p>
+        I may not always be perfect. Sometimes I make mistakes,
+        sometimes I act childish, and sometimes I might not express
+        my love in the best way. But one thing I never want you to
+        doubt is how special you are to me.
+    </p>
+
+    <p>
+        Thank you for being my girlfriend, my best friend, my guide,
+        my safe place and my reason to smile even when I have a
+        thousand reasons to be sad.
+    </p>
+
+    <div class="divider"></div>
+
+    <p class="closing">
+        Happy birthday, my baby. ❤️
+    </p>
+
+    <p>
+        I hope I get to celebrate many more birthdays with you,
+        watch you grow, achieve your dreams, laugh with you, annoy you,
+        learn from you and love you even more with every passing year.
+    </p>
+
+    <p>
+        I love you more than these words could ever explain.
+        Today, tomorrow and always. ❤️🥹
+    </p>
+
+    <div class="divider"></div>
+
+    <!-- ROMANTIC VIDEO -->
+    <div class="video-section">
+
+        <h2>🎬 A Special Moment For You ❤️</h2>
+
+        <p>
+            Every moment with you is a memory worth keeping.
+            Here's a little something made with love, just for you. 🥹
+        </p>
+
+        <video controls playsinline preload="metadata">
+            <source src="romantic_memories.mp4" type="video/mp4">
+            Your browser does not support video playback.
+        </video>
+
+        <div class="video-caption">
+            Every second with you is special ❤️
+        </div>
+
+    </div>
+
+    <h2 class="final-wish">
+        HAPPY BIRTHDAY, MY QUEEN! 👑
+    </h2>
+
+    <div class="heart">♥ ♥ ♥</div>
+
+    <div class="footer">
+        Forever Yours ❤️ I love loving you
+    </div>
+
+</div>
+
+</body>
+</html>
